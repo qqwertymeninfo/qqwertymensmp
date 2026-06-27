@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QQWERTYMEN SMP</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron',sans-serif;
+}
+
+body{
+background:#070707;
+color:#fff;
+overflow-x:hidden;
+}
+
+/* Анимированный фон */
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 20% 20%,#8a2be255,transparent 35%),
+radial-gradient(circle at 80% 70%,#6a00ff44,transparent 35%);
+animation:bgMove 8s ease-in-out infinite alternate;
+z-index:-2;
+}
+
+@keyframes bgMove{
+from{transform:translateY(0);}
+to{transform:translateY(-40px);}
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:20px;
+background:#111;
+border-bottom:2px solid #8a2be2;
+position:sticky;
+top:0;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+padding:12px 20px;
+border-radius:10px;
+transition:.3s;
+}
+
+nav a:hover{
+background:#8a2be2;
+box-shadow:0 0 20px #8a2be2;
+}
+
+header{
+text-align:center;
+padding:80px 20px;
+}
+
+header h1{
+font-size:60px;
+color:#b84dff;
+text-shadow:0 0 20px #8a2be2;
+}
+
+header p{
+margin:20px;
+font-size:20px;
+color:#ccc;
+}
+
+.ip{
+display:inline-block;
+padding:15px 30px;
+background:#111;
+border:2px solid #8a2be2;
+border-radius:15px;
+font-size:22px;
+box-shadow:0 0 20px #8a2be2;
+}
+
+.buttons{
+margin-top:30px;
+}
+
+.btn{
+display:inline-block;
+margin:10px;
+padding:15px 30px;
+background:#8a2be2;
+color:white;
+text-decoration:none;
+border-radius:12px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+box-shadow:0 0 25px #8a2be2;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:#111;
+border-left:5px solid #8a2be2;
+margin:20px 0;
+padding:20px;
+border-radius:15px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 0 25px #8a2be2;
+}
+
+.card h2{
+color:#c77dff;
+margin-bottom:10px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+margin-top:50px;
+border-top:2px solid #8a2be2;
+color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#rules">📜 Правила</a>
+<a href="https://discord.gg/kVtG94tM6" target="_blank">💬 Discord</a>
+<a href="https://dalink.to/qqwertymen" target="_blank">💎 Донат</a>
+</nav>
+
+<header>
+
+<h1>QQWERTYMEN SMP</h1>
+
+<p>Лучший Minecraft сервер для выживания!</p>
+
+<div class="ip">
+🌍 IP: <b>qqwertymensmp.aternos.me</b>
+</div>
+
+<div class="buttons">
+
+<a class="btn" onclick="copyIP()">📋 Скопировать IP</a>
+
+<a class="btn" href="https://discord.gg/kVtG94tM6" target="_blank">
+💬 Discord
+</a>
+
+<a class="btn" href="https://dalink.to/qqwertymen" target="_blank">
+💎 Донат
+</a>
+
+</div>
+
+</header>
+
+<div class="container" id="rules">
+
+<div class="card">
+<h2>🚫 Не оскорбляйте игроков</h2>
+<p>Уважайте остальных участников сервера.</p>
+</div>
+
+<div class="card">
+<h2>❌ Читы запрещены</h2>
+<p>Любые сторонние программы запрещены.</p>
+</div>
+
+<div class="card">
+<h2>💬 Не спамьте</h2>
+<p>Флуд и реклама других серверов запрещены.</p>
+</div>
+
+<div class="card">
+<h2>⚠ Не используйте баги</h2>
+<p>Использование ошибок сервера запрещено.</p>
+</div>
+
+<div class="card">
+<h2>👑 Не выдавайте себя за администрацию</h2>
+<p>За это можно получить бан.</p>
+</div>
+
+<div class="card">
+<h2>🛡 Соблюдайте решения администрации</h2>
+<p>Администрация помогает поддерживать порядок.</p>
+</div>
+
+<div class="card">
+<h2>🔨 Наказания</h2>
+<p>Предупреждение → мут → кик → бан.</p>
+</div>
+
+</div>
+
+<footer>
+💜 QQWERTYMEN SMP © 2026
+</footer>
+
+<script>
+function copyIP(){
+navigator.clipboard.writeText("qqwertymensmp.aternos.me");
+alert("IP сервера скопирован!");
+}
+</script>
+
+</body>
+</html>
